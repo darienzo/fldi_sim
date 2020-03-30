@@ -9,5 +9,5 @@
 
 function density = cfd_density(x,y,z)
     n = size(x);
-    density = ones(n(1),n(2),length(z));
+    density = ones(n(1),n(2),length(z)).*y;
 end
